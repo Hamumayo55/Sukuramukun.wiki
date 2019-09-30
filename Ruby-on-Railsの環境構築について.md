@@ -45,7 +45,6 @@ $ bundle -v
 $ bundle install --path=vendor/bundle  
 $ bundle exec rails new product_name
 ``` 
-なんかいろいろ聞かれるのでとりあえずYと答える
   
 3. ライブラリのインストールとアプリケーションの起動  
 ```

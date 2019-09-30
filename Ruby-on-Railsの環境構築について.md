@@ -46,7 +46,7 @@ $ bundle install --path=vendor/bundle
 $ bundle exec rails new product_name
 ``` 
   
-3. ライブラリのインストールとアプリケーションの起動  
+3. ライブラリのインストールとアプリケーションの起動 (product_nameのディレクトリに移動する) 
 ```
 $ bundle install --path=vendor/bundle  
 $ bundle exec rails s

@@ -43,7 +43,7 @@ $ bundle -v
 2. Gemfileができるので好きなエディタで開いて`# gem "rails"`の#を消して、さらに`gem "rails","~>5"`に変更するとRails5の最新がインストールされる.     
 ```
 $ bundle install --path=vendor/bundle  
-$ bundle exec rails new .
+$ bundle exec rails new product_name
 ``` 
 なんかいろいろ聞かれるのでとりあえずYと答える
   

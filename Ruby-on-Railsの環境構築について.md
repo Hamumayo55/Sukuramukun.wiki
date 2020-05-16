@@ -18,6 +18,7 @@ eval "$(rbenv init -)"
 
 3. バージョンの変更  
 ```
+$ rbenv install 2.6.3 (rbenv install -lで2.6.3があることを確認)
 $ rbenv global 2.6.3  
 $ rbenv rehash   
 $ ruby -v  
